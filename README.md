@@ -54,7 +54,8 @@ georgieoriginals.com/
 ├── vercel.json                    # Vercel deployment config
 ├── .gitignore                     # Git ignore rules
 ├── README.md                      # This file
-└── claude.md                      # Development session notes
+├── AGENTS.md                      # Notes for coding agents
+└── CLAUDE.md                      # Imports AGENTS.md
 ```
 
 ## Getting Started
@@ -100,7 +101,7 @@ This installs Sharp for image processing.
    }
    ```
 
-The optimization script updates `paintings.json` automatically with the correct paths.
+The optimization script does not edit `paintings.json`. Point `thumbnail` at the file in `thumbs/` and `image` at the file in `optimized/` yourself.
 
 ### 3. Customize Content
 
@@ -191,7 +192,6 @@ The `npm run optimize` script uses Sharp to:
 - Create 600px thumbnails (85% quality JPEG)
 - Create 1200px optimized full-size (90% quality JPEG)
 - Back up originals to `originals/` folder
-- Update `paintings.json` with new paths
 
 **Results:**
 - 88.9% reduction in initial gallery load
@@ -303,7 +303,3 @@ All rights reserved. The code structure may be used as a template, but the artwo
 ## Support
 
 For issues or questions, contact: aaron@aaronroy.com
-
-## Session Documentation
-
-For detailed development notes, technical decisions, and session history, see [claude.md](claude.md).
